@@ -2,13 +2,13 @@
 
 A football (soccer) related brand or platform connected to FIFA, likely focused on the sport of football — could be a fan site, sports community, football club, gaming community around FIFA, or a football-related business. The brand revolves around the world's most popular sport and its international governing body.
 
-Source: https://-cf37a919.zappy5.app
+Source: https://example.com
 
 ---
 
 ## כל משחקי הכדורגל היום בשידור חי — פיפא כדורגל ישראלי
 
-URL: https://-cf37a919.zappy5.app
+URL: https://example.com
 Description: רוצה לדעת איזה משחקי כדורגל משודרים עכשיו? פיפא כדורגל ישראלי מביא לך את כל שידורי הכדורגל היומיים, כולל ליגות מובילות ומונדיאל 2026. היכנסו וצפו ב-yalla live football בקלות!
 
 כל משחקי הכדורגל היום בשידור חי — פיפא כדורגל ישראלי
@@ -632,7 +632,7 @@ Description: רוצה לדעת איזה משחקי כדורגל משודרים �
 
 ## מדיניות פרטיות
 
-URL: https://-cf37a919.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -900,7 +900,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-cf37a919.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1177,7 +1177,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-cf37a919.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1473,7 +1473,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפנית אלינו
 
-URL: https://-cf37a919.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: פיפא כדורגל ישראלי - תודה שפנית אלינו
 
 תודה שפנית אלינו
