@@ -1,0 +1,70 @@
+# פיפא כדורגל ישראלי — Generative Engine Optimization Map
+
+> A football (soccer) related brand or platform connected to FIFA, likely focused on the sport of football — could be a fan site, sports community, football club, gaming community around FIFA, or a football-related business. The brand revolves around the world's most popular sport and its international governing body.
+
+---
+
+## Pages
+
+### בית
+https://-cf37a919.zappy5.app
+רוצה לדעת איזה משחקי כדורגל משודרים עכשיו? פיפא כדורגל ישראלי מביא לך את כל שידורי הכדורגל היומיים, כולל ליגות מובילות ומונדיאל 2026. היכנסו וצפו ב-yalla live football בקלות!
+
+### תודה שפנית אלינו
+https://-cf37a919.zappy5.app/thank-you
+פיפא כדורגל ישראלי - תודה שפנית אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-cf37a919.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-cf37a919.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-cf37a919.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-cf37a919.zappy5.app
+- Endpoint: https://-cf37a919.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About פיפא כדורגל ישראלי
+A football (soccer) related brand or platform connected to FIFA, likely focused on the sport of football — could be a fan site, sports community, football club, gaming community around FIFA, or a football-related business. The brand revolves around the world's most popular sport and its international governing body.
+
+## Target Audience
+- קבוצות כדורגל צעירות
+- חובבי ספורט מושבעים
+- מאמני כדורגל צעירים
+
+## Industry
+Sports & Football
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-cf37a919.zappy5.app/sitemap.xml
+- Robots: https://-cf37a919.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-cf37a919.zappy5.app/llms-full.txt
